@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.idea/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Temporary test file
+quick_test.py
+
+# OS files
+.DS_Store
+Thumbs.db
